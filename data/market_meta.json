@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T17:47:32+00:00",
+  "updated": "2026-12-03T21:45:31+00:00",
   "log": [
     {
       "market": "COPPER",
       "source": "yfinance:HG=F",
       "status": "ok",
-      "last": "2026-12-02",
-      "value": 5.6525
+      "last": "2026-12-03",
+      "value": 5.685
     },
     {
       "market": "ZINC",
@@ -48,43 +48,43 @@
       "market": "NATGAS",
       "source": "yfinance:NG=F",
       "status": "ok",
-      "last": "2026-12-02",
-      "value": 3.496
+      "last": "2026-12-03",
+      "value": 3.696
     },
     {
       "market": "NATGAS",
       "source": "fred:DHHNGSP",
       "status": "ok",
-      "last": "2026-11-24",
-      "value": 3.3
+      "last": "2026-12-01",
+      "value": 3.14
     },
     {
       "market": "DIESEL",
       "source": "yfinance:HO=F",
       "status": "ok",
-      "last": "2026-12-02",
-      "value": 3.7432
+      "last": "2026-12-03",
+      "value": 3.5842
     },
     {
       "market": "DIESEL",
       "source": "fred:DDFUELNYH",
       "status": "ok",
-      "last": "2026-11-24",
-      "value": 3.793
+      "last": "2026-12-01",
+      "value": 3.824
     },
     {
       "market": "BRENT",
       "source": "yfinance:BZ=F",
       "status": "ok",
-      "last": "2026-12-02",
-      "value": 92.169998
+      "last": "2026-12-03",
+      "value": 90.089996
     },
     {
       "market": "BRENT",
       "source": "fred:DCOILBRENTEU",
       "status": "ok",
-      "last": "2026-11-24",
-      "value": 91.8
+      "last": "2026-12-01",
+      "value": 98.28
     },
     {
       "market": "MFG_WAGES",
